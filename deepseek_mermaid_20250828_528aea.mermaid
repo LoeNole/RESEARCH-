@@ -1,0 +1,61 @@
+flowchart TD
+A[Start: Research Initiation] --> B[Phase 1: Preparation]
+    
+subgraph B[Phase 1: Preparation]
+    direction TB
+    B1[Define Research Objectives &<br>Problem Statement]
+    B2[Develop Research Instruments:<br>- Time Tracking Sheet<br>- Likert Scale Survey]
+    B3[Select Participants<br>2-3 Teachers with experience<br>in manual seating charts]
+    B4[Develop & Finalize<br>Classroom Seat Planner Program]
+end
+
+B --> C[Phase 2: Data Gathering Procedure]
+    
+subgraph C[Phase 2: Data Gathering Procedure]
+    direction LR
+    C1[Pre-Task Briefing:<br>Explain study purpose &<br>demo the program]
+    C1 --> C2[Task 1: Manual Method]
+    C2 --> C3[Task 2: Program Method]
+    C3 --> C4[Post-Task Survey]
+    
+    subgraph C2[Task 1: Manual Method]
+        direction TB
+        C2a[Provide list of<br>10+ student names]
+        C2b[Teacher creates seating chart<br>using usual method]
+        C2c[Record time taken<br>on Time Tracking Sheet]
+    end
+
+    subgraph C3[Task 2: Program Method]
+        direction TB
+        C3a[Provide same list of<br>10+ student names]
+        C3b[Teacher uses Seat Planner<br>to generate arrangement]
+        C3c[Record time taken<br>on Time Tracking Sheet]
+    end
+    
+    subgraph C4[Post-Task Survey]
+        direction TB
+        C4a[Teacher completes<br>Likert Scale Survey]
+        C4b[Survey measures:<br>Fairness, Randomness,<br>Ease of Use, Time Saving,<br>Overall Satisfaction]
+    end
+end
+
+C --> D[Phase 3: Data Analysis]
+    
+subgraph D[Phase 3: Data Analysis]
+    direction TB
+    D1[Collect Quantitative Data:<br>- Time Tracking Sheets<br>- Survey Responses]
+    D2[Perform Descriptive Statistical Analysis:<br>Calculate Mean & Standard Deviation]
+    D3[Comparative Analysis:<br>Manual vs. Program Methods]
+    D4[Present Results in<br>Tables & Charts]
+end
+
+D --> E[Phase 4: Conclusion & Output]
+    
+subgraph E[Phase 4: Conclusion & Output]
+    direction TB
+    E1[Interpret Analyzed Data]
+    E2[Draw Conclusions on:<br>1. Advantages/Disadvantages<br>2. Perceived Fairness/Randomness<br>3. Effectiveness & Time Reduction]
+    E3[Expected Output:<br>Provide quantitative evidence<br>that the tool is effective, fair,<br>and saves time for educators.]
+end
+
+E --> F[End: Research Completion]
